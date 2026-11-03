@@ -155,6 +155,6 @@ Outras melhorias que podem ser adicionadas futuramente incluem:
 
 Projeto inicial em Python, desenvolvido para fins de aprendizado e aprimoramento de conhecimentos em automação de arquivos.
 
-## Licença
+<!-- ## Licença
 
-Nenhuma licença foi definida para este projeto até o momento.
+Nenhuma licença foi definida para este projeto até o momento. -->
